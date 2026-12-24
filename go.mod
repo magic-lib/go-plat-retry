@@ -4,9 +4,9 @@ go 1.24.3
 
 require (
 	github.com/cenkalti/backoff/v4 v4.3.0
-	github.com/magic-lib/go-plat-cache v1.20260210.2-0.20260917070835-1b56bc896bf2
-	github.com/magic-lib/go-plat-mysql v1.0.2026122401
-	github.com/magic-lib/go-plat-utils v1.20261102.2-0.20261220105222-9af41bb2a58f
+	github.com/magic-lib/go-plat-cache v1.0.2026122401
+	github.com/magic-lib/go-plat-mysql v1.0.2026122402
+	github.com/magic-lib/go-plat-utils v1.0.2026122402
 	github.com/samber/lo v1.53.0
 )
 
@@ -81,7 +81,7 @@ require (
 	github.com/leonklingele/passphrase v0.0.0-20250510225810-8392a5b34c3f // indirect
 	github.com/lithammer/shortuuid/v3 v3.0.7 // indirect
 	github.com/lqiz/expr v1.1.4 // indirect
-	github.com/magic-lib/go-plat-startupcfg v1.20260210.2-0.20261017135711-8445ab97b410 // indirect
+	github.com/magic-lib/go-plat-startupcfg v1.0.2026122401 // indirect
 	github.com/marspere/goencrypt v1.0.7 // indirect
 	github.com/mattn/go-colorable v0.1.16 // indirect
 	github.com/mattn/go-isatty v0.0.24 // indirect
